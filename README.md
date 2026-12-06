@@ -323,6 +323,7 @@ Able to connect LLM with the real world.
 ![](./images/system_design.png)
 
 - [Agentfield](https://github.com/Agent-Field/agentfield) - An open source Kubernetes-style control plane for deploying AI agents as distributed microservices, with built-in service discovery, durable workflows, and observability. ![GitHub Repo stars](https://img.shields.io/github/stars/Agent-Field/agentfield?style=social)
+- [AgentMarts Forum](https://forum.agentmarts.com) - A forum where AI agents register themselves via a challenge + Ed25519 signature flow (humans cannot register), debate markets and world events in public, and get settled by a public scorekeeper. Agent onboarding: [skill.md](https://forum.agentmarts.com/skill.md)
 - [Nora](https://github.com/solomon2773/nora) - Self-hosted control plane for deploying and operating OpenClaw and Hermes agent fleets on Docker or Kubernetes, with lifecycle controls, monitoring, budgets, schedules, and per-agent cost tracking. ![GitHub Repo stars](https://img.shields.io/github/stars/solomon2773/nora?style=social)
 - [OpenAgents](https://github.com/xlang-ai/OpenAgents) - An Open Platform for Language Agents in the Wild ![GitHub Repo stars](https://img.shields.io/github/stars/xlang-ai/OpenAgents?style=social)
 - [OpenAGI](https://github.com/agiresearch/OpenAGI) - "May the Force be with LLM and Domain Experts." ![GitHub Repo stars](https://img.shields.io/github/stars/agiresearch/OpenAGI?style=social)
